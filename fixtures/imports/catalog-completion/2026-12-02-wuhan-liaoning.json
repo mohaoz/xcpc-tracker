@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-02T11:32:17.414Z",
+  "version": "0.9.3",
+  "input_catalog_sha256": "0302931c2f5a0883edf59494f24974ec17a65d8ad737af5c294eb62b3d0c7df3",
+  "output_catalog_sha256": "e905b2bd0ebce924b2c3c18a8f237bd928a4df9875c69f3b4c57e5ca8730ebd7",
+  "existing_entities_unchanged": {
+    "contests": 264,
+    "problems": 3255
+  },
+  "existing_entities_sha256": "cfc69cabd97bf7136285f157ba7c7ab02c6fd8ed7927656e47470dc23384059e",
+  "added_contests": [
+    "17e16cbd-ca2b-50d4-b543-c3932b52d569",
+    "bd9e8d4f-a323-53a9-beed-1d8a30eeea38"
+  ],
+  "added_problems": 27,
+  "added_ratings": 0,
+  "added_awards": 1,
+  "problem_review": "../qoj/2026-12-02-wuhan-liaoning-reviewed.json",
+  "standings_review": "../rankland/2026-12-02-wuhan-liaoning.json"
+}

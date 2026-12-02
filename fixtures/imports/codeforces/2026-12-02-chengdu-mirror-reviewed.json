@@ -1,0 +1,94 @@
+[
+  {
+    "title": "The 2026 ICPC Asia Chengdu Regional Contest (The 5th Universal Cup. Stage 5: Grand Prix of Chengdu)",
+    "url": "https://codeforces.com/gym/106799",
+    "target_contest_ids": [
+      "60096f8b-c28a-5574-9102-cb63a5e763a1"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewed_at": "2026-12-02T11:47:24.070Z",
+      "evidence": "Codeforces public Gym A–M dashboard and unique exact title and ordinal matches to QOJ 4607 and the reviewed original event. The original source and event time remain authoritative."
+    },
+    "problems": [
+      {
+        "ordinal": "A",
+        "title": "Average of Averages",
+        "url": "https://codeforces.com/gym/106799/problem/A",
+        "provider_problem_id": "106799:A"
+      },
+      {
+        "ordinal": "B",
+        "title": "Bouncing Particles",
+        "url": "https://codeforces.com/gym/106799/problem/B",
+        "provider_problem_id": "106799:B"
+      },
+      {
+        "ordinal": "C",
+        "title": "Counting Arrays",
+        "url": "https://codeforces.com/gym/106799/problem/C",
+        "provider_problem_id": "106799:C"
+      },
+      {
+        "ordinal": "D",
+        "title": "Duel of Wrath",
+        "url": "https://codeforces.com/gym/106799/problem/D",
+        "provider_problem_id": "106799:D"
+      },
+      {
+        "ordinal": "E",
+        "title": "Enclose the Point",
+        "url": "https://codeforces.com/gym/106799/problem/E",
+        "provider_problem_id": "106799:E"
+      },
+      {
+        "ordinal": "F",
+        "title": "First Word",
+        "url": "https://codeforces.com/gym/106799/problem/F",
+        "provider_problem_id": "106799:F"
+      },
+      {
+        "ordinal": "G",
+        "title": "Graph Reconstruction",
+        "url": "https://codeforces.com/gym/106799/problem/G",
+        "provider_problem_id": "106799:G"
+      },
+      {
+        "ordinal": "H",
+        "title": "Hidden Order",
+        "url": "https://codeforces.com/gym/106799/problem/H",
+        "provider_problem_id": "106799:H"
+      },
+      {
+        "ordinal": "I",
+        "title": "Invisible Edges",
+        "url": "https://codeforces.com/gym/106799/problem/I",
+        "provider_problem_id": "106799:I"
+      },
+      {
+        "ordinal": "J",
+        "title": "Joint Relocation",
+        "url": "https://codeforces.com/gym/106799/problem/J",
+        "provider_problem_id": "106799:J"
+      },
+      {
+        "ordinal": "K",
+        "title": "Keep Your Distance",
+        "url": "https://codeforces.com/gym/106799/problem/K",
+        "provider_problem_id": "106799:K"
+      },
+      {
+        "ordinal": "L",
+        "title": "Long Slides",
+        "url": "https://codeforces.com/gym/106799/problem/L",
+        "provider_problem_id": "106799:L"
+      },
+      {
+        "ordinal": "M",
+        "title": "Minimum Records",
+        "url": "https://codeforces.com/gym/106799/problem/M",
+        "provider_problem_id": "106799:M"
+      }
+    ]
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-02T11:47:24.070Z",
+  "input_catalog_sha256": "e905b2bd0ebce924b2c3c18a8f237bd928a4df9875c69f3b4c57e5ca8730ebd7",
+  "contest_id": "ca1b5147-959b-59c2-8293-792b9eff7097",
+  "page_url": "https://rl.algoux.cn/collection/official?rankId=icpc2019shenyang",
+  "page_info_url": "https://rl.algoux.cn/api/v2/public/contests/icpc2019shenyang",
+  "page_info_sha256": "e214b5625c6678fd5501ce67dbf4af0c29d52965b8fa82eb14cb963bcc684d55",
+  "start_at": "2019-11-17T09:00:00+08:00",
+  "srk_commit_sha": "e634e945f8d02bf8bf04a6d3a984c4b45ab50b21",
+  "srk_path": "official/icpc/icpc2019/icpc2019shenyang.srk.json",
+  "srk_sha256": "9d817ebee871a984ddef84d17dc06319c6c29cf1ad673ff12cace3aace097cc3",
+  "original_domjudge": {
+    "url": "https://raw.githubusercontent.com/algoux/srk-collection-raw/master/files/icpc2019shenyang/icpc2019shenyang_Scoreboard%20-%20DOMjudge.html",
+    "git_blob_sha1": "23813125ce8ce5cd7e2e9cb309025945c8fd1c80",
+    "sha256": "353999226052ae04ae1f27e9d63d6934f005b03d1b7ef8674ad28c75b9e564fb",
+    "problem_headers": [
+      {
+        "title": "Leftbest",
+        "ordinal": "A"
+      },
+      {
+        "title": "First Date",
+        "ordinal": "B"
+      },
+      {
+        "title": "Sequence",
+        "ordinal": "C"
+      },
+      {
+        "title": "Quickpow",
+        "ordinal": "D"
+      },
+      {
+        "title": "Capture Stars",
+        "ordinal": "E"
+      },
+      {
+        "title": "Crossroads",
+        "ordinal": "F"
+      },
+      {
+        "title": "Triangulation",
+        "ordinal": "G"
+      },
+      {
+        "title": "Points",
+        "ordinal": "H"
+      },
+      {
+        "title": "Parallel Network Analysis",
+        "ordinal": "I"
+      },
+      {
+        "title": "Graph",
+        "ordinal": "J"
+      },
+      {
+        "title": "Rooted Tree",
+        "ordinal": "K"
+      },
+      {
+        "title": "Flowers",
+        "ordinal": "L"
+      },
+      {
+        "title": "Interesting Strings",
+        "ordinal": "M"
+      }
+    ]
+  },
+  "award_decision": {
+    "status": "blocked",
+    "reason": "No explicit supported medal counts",
+    "evidence": "RankLand explicitly states that the original medal data is missing."
+  },
+  "rating_decision": {
+    "status": "withheld",
+    "reason": "The XCPC Rating rows use a shared standings archive URL and do not carry individual QOJ IDs."
+  }
+}

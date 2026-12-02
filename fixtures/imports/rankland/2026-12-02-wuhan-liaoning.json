@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-02T11:32:17.414Z",
+  "reviewed_by": "Codex",
+  "input_catalog_sha256": "0302931c2f5a0883edf59494f24974ec17a65d8ad737af5c294eb62b3d0c7df3",
+  "srk_commit_sha": "e634e945f8d02bf8bf04a6d3a984c4b45ab50b21",
+  "srk_index_sha256": "64e5ef7e799ed260790a662ba4f53ac95e51732150f12ce3dd3067c82b592a4f",
+  "collection_sha256": "35944e47b1152cfcf6c92fc02a1dfa631da33ead13cccf906788ad55200bdfaa",
+  "attribution": "algoUX / srk-collection (AGPL-3.0); Hei-MaoM / XCPC Rating",
+  "rating_snapshot": {
+    "url": "https://hei-maom.github.io/xcpcrating/data/problems-index.json",
+    "sha256": "8578009f3b28d3f7c61f14dbaf587a99ab56ea16b160de4f645a718dc5a2b665"
+  },
+  "contests": [
+    {
+      "contest_id": "17e16cbd-ca2b-50d4-b543-c3932b52d569",
+      "source_title": "「华为杯」第 51 届 ICPC 国际大学生程序设计竞赛区域赛武汉站",
+      "start_at": "2026-11-01T10:00:00+08:00",
+      "page_url": "https://rl.algoux.cn/collection/official?rankId=icpc2026wuhan",
+      "page_info_url": "https://rl.algoux.cn/api/v2/public/contests/icpc2026wuhan",
+      "page_info_sha256": "8e03a222eb5b5e57cc222e5b28eaed289950417b22408f809938e22aefd1181f",
+      "srk_file_id": "114641838652219392",
+      "srk_path": "official/icpc/icpc2026/icpc2026wuhan.srk.json",
+      "srk_url": "https://raw.githubusercontent.com/algoux/srk-collection/e634e945f8d02bf8bf04a6d3a984c4b45ab50b21/official/icpc/icpc2026/icpc2026wuhan.srk.json",
+      "srk_git_blob_sha1": "36e8577a0bd4e52ab764fe7c39db636599b3bb4e",
+      "srk_sha256": "4e18113543ecd9562b6c28b12f03fd6f0c046ae0d3d81cd465748eda25635e1f",
+      "event_identity": {
+        "organizer_url": "https://icpc.pku.edu.cn/docs/2026-09/bb7392b3bfde45dda21e1975945e63bf.pdf",
+        "statement_url": "https://contest.ucup.ac/download.php?contest_id=4694&id=23665&type=statement#page=2",
+        "corroboration_url": "https://bkjy.ucas.edu.cn/index.php/xwzx/8051-icpc-2115",
+        "qoj_contest_url": "https://qoj.ac/contest/4694?v=1",
+        "problem_ordinals": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M"
+        ],
+        "evidence": "The QOJ original-event page supplies the full titles and problem IDs. The statements and organizer evidence match the same event and date, and the original standings have the same full set of ordinals.",
+        "original_board_url": "https://board.xcpcio.com/icpc/51st/wuhan",
+        "time_note": "Both final standings list 10:00 (UTC+08:00). The draft schedule in the invitation listed 09:00 (UTC+08:00)."
+      },
+      "sorter": {
+        "algorithm": "ICPC",
+        "config": {
+          "noPenaltyResults": [
+            "FB",
+            "AC",
+            "?",
+            "CE",
+            "UKE",
+            null
+          ],
+          "penalty": [
+            20,
+            "min"
+          ],
+          "timePrecision": "min",
+          "timeRounding": "floor"
+        }
+      },
+      "award_decision": {
+        "status": "withheld",
+        "group": {
+          "label": "正式参赛队伍",
+          "basis": "The unfiltered ICPC series applies to user.official === true."
+        },
+        "official_rule": {
+          "preset": "ICPC",
+          "options": {
+            "count": {
+              "value": [
+                37,
+                74,
+                111
+              ],
+              "noTied": true
+            }
+          }
+        },
+        "eligible_team_count": 369,
+        "boundary_rows": [
+          {
+            "rank": 37,
+            "at": {
+              "teamId": "D54",
+              "solved": 6,
+              "penalty": 930
+            },
+            "next": {
+              "teamId": "A50",
+              "solved": 6,
+              "penalty": 934
+            }
+          },
+          {
+            "rank": 111,
+            "at": {
+              "teamId": "B32",
+              "solved": 4,
+              "penalty": 546
+            },
+            "next": {
+              "teamId": "D51",
+              "solved": 4,
+              "penalty": 546
+            }
+          },
+          {
+            "rank": 222,
+            "at": {
+              "teamId": "C11",
+              "solved": 3,
+              "penalty": 492
+            },
+            "next": {
+              "teamId": "F50",
+              "solved": 3,
+              "penalty": 498
+            }
+          }
+        ],
+        "reason": "Tied medal boundary requires explicit review"
+      },
+      "rating_decision": {
+        "status": "withheld",
+        "contest_slug": "icpc__icpc2026__icpc2026wuhan",
+        "row_count": 13,
+        "reason": "Rows have no problem title or CF/QOJ URL; ordinal, event title and date do not establish per-problem ownership."
+      }
+    },
+    {
+      "contest_id": "bd9e8d4f-a323-53a9-beed-1d8a30eeea38",
+      "source_title": "2026 年辽宁省大学生程序设计竞赛暨 ICPC 国际大学生程序设计竞赛（辽宁省赛）",
+      "start_at": "2026-11-14T09:00:00+08:00",
+      "page_url": "https://rl.algoux.cn/collection/official?rankId=lncpc7th",
+      "page_info_url": "https://rl.algoux.cn/api/v2/public/contests/lncpc7th",
+      "page_info_sha256": "cd1cae16f2884b7534e4347c15878b54b2d864e31fcbf8df4f509dca7015876a",
+      "srk_file_id": "118189938918522880",
+      "srk_path": "official/provincial/ln/lncpc7th.srk.json",
+      "srk_url": "https://raw.githubusercontent.com/algoux/srk-collection/e634e945f8d02bf8bf04a6d3a984c4b45ab50b21/official/provincial/ln/lncpc7th.srk.json",
+      "srk_git_blob_sha1": "23bd788aa0ecbe0b8e45373282e66d599325d01e",
+      "srk_sha256": "2ff45f7ad18c85e3dc0b8b162ec8ec29f5aab42946beedefcc025f55e7a0107b",
+      "event_identity": {
+        "organizer_url": "https://neunews.neu.edu.cn/info/1006/989111.htm",
+        "statement_url": "https://qoj.ac/cached-downloads/047dc9dc7b4738c6411f28dba62b2d59de0944e1c010d68753134d2ea41f3597/b31f38aa8aae67b02158667c72880fc8c5402344eea5106d1d50831dbe4174f9#page=1",
+        "qoj_contest_url": "https://qoj.ac/contest/4707",
+        "problem_ordinals": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N"
+        ],
+        "evidence": "The QOJ original-event page supplies the full titles and problem IDs. The statements and organizer evidence match the same event and date, and the original standings have the same full set of ordinals."
+      },
+      "sorter": {
+        "algorithm": "ICPC",
+        "config": {
+          "noPenaltyResults": [
+            "FB",
+            "AC",
+            "?",
+            "CE",
+            "UKE",
+            null
+          ],
+          "penalty": [
+            20,
+            "min"
+          ],
+          "timePrecision": "min",
+          "timeRounding": "floor"
+        }
+      },
+      "award_decision": {
+        "status": "approved",
+        "group": {
+          "marker": "official",
+          "label": "省内队伍",
+          "basis": "The primary provincial award series is explicitly filtered to in-province teams. Out-of-province guests have a separate series."
+        },
+        "official_rule": {
+          "preset": "ICPC",
+          "options": {
+            "count": {
+              "value": [
+                13,
+                27,
+                41
+              ]
+            },
+            "filter": {
+              "byMarker": "official"
+            }
+          }
+        },
+        "eligible_team_count": 138,
+        "boundary_rows": [
+          {
+            "rank": 13,
+            "at": {
+              "teamId": "p-K4",
+              "solved": 9,
+              "penalty": 1111
+            },
+            "next": {
+              "teamId": "p-B5",
+              "solved": 9,
+              "penalty": 1165
+            }
+          },
+          {
+            "rank": 40,
+            "at": {
+              "teamId": "p-B8",
+              "solved": 6,
+              "penalty": 621
+            },
+            "next": {
+              "teamId": "p-D9",
+              "solved": 6,
+              "penalty": 630
+            }
+          },
+          {
+            "rank": 81,
+            "at": {
+              "teamId": "p-G3",
+              "solved": 3,
+              "penalty": 182
+            },
+            "next": {
+              "teamId": "p-G8",
+              "solved": 3,
+              "penalty": 214
+            }
+          }
+        ],
+        "value": {
+          "source": "explicit",
+          "sourceProvider": "rankland",
+          "sourceLabel": "RankLand",
+          "sourceUrl": "https://rl.algoux.cn/collection/official?rankId=lncpc7th",
+          "eligibleTeamCount": 138,
+          "cutoffs": {
+            "gold": {
+              "rank": 13,
+              "teamId": "p-K4",
+              "solved": 9,
+              "penalty": 1111
+            },
+            "silver": {
+              "rank": 40,
+              "teamId": "p-B8",
+              "solved": 6,
+              "penalty": 621
+            },
+            "bronze": {
+              "rank": 81,
+              "teamId": "p-G3",
+              "solved": 3,
+              "penalty": 182
+            }
+          }
+        },
+        "evidence": {
+          "group": "official",
+          "series_index": 0,
+          "medal_counts": [
+            13,
+            27,
+            41
+          ],
+          "penalty_unit": "minutes",
+          "source_penalty_units": [
+            "s"
+          ],
+          "ties": "No tied medal boundary",
+          "final": "Contest ended; complete statuses and consistent scores; no pending results; frozenDuration is schedule metadata"
+        }
+      },
+      "rating_decision": {
+        "status": "withheld",
+        "contest_slug": "provincial__ln__lncpc7th",
+        "row_count": 14,
+        "reason": "Rows have no problem title or CF/QOJ URL; ordinal, event title and date do not establish per-problem ownership."
+      }
+    }
+  ]
+}

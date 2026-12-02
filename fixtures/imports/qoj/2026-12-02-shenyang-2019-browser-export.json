@@ -1,0 +1,92 @@
+{
+  "provider": "qoj",
+  "source_type": "contest_page_browser_accessibility_export",
+  "contests": [
+    {
+      "title": "The 2019 ICPC Asia Shenyang Regional Contest",
+      "source_title": "The 2019 ICPC Asia Shenyang Regional Contest",
+      "url": "https://qoj.ac/contest/4931",
+      "fetched_url": "https://qoj.ac/contest/4931",
+      "problems": [
+        {
+          "ordinal": "A",
+          "title": "Leftbest",
+          "url": "https://qoj.ac/contest/4931/problem/28887",
+          "provider_problem_id": "28887"
+        },
+        {
+          "ordinal": "B",
+          "title": "First Date",
+          "url": "https://qoj.ac/contest/4931/problem/28888",
+          "provider_problem_id": "28888"
+        },
+        {
+          "ordinal": "C",
+          "title": "Sequence",
+          "url": "https://qoj.ac/contest/4931/problem/28889",
+          "provider_problem_id": "28889"
+        },
+        {
+          "ordinal": "D",
+          "title": "Quickpow",
+          "url": "https://qoj.ac/contest/4931/problem/28890",
+          "provider_problem_id": "28890"
+        },
+        {
+          "ordinal": "E",
+          "title": "Capture Stars",
+          "url": "https://qoj.ac/contest/4931/problem/28891",
+          "provider_problem_id": "28891"
+        },
+        {
+          "ordinal": "F",
+          "title": "Crossroads",
+          "url": "https://qoj.ac/contest/4931/problem/28892",
+          "provider_problem_id": "28892"
+        },
+        {
+          "ordinal": "G",
+          "title": "Triangulation",
+          "url": "https://qoj.ac/contest/4931/problem/28893",
+          "provider_problem_id": "28893"
+        },
+        {
+          "ordinal": "H",
+          "title": "Points",
+          "url": "https://qoj.ac/contest/4931/problem/28894",
+          "provider_problem_id": "28894"
+        },
+        {
+          "ordinal": "I",
+          "title": "Parallel Network Analysis",
+          "url": "https://qoj.ac/contest/4931/problem/28895",
+          "provider_problem_id": "28895"
+        },
+        {
+          "ordinal": "J",
+          "title": "Graph",
+          "url": "https://qoj.ac/contest/4931/problem/28896",
+          "provider_problem_id": "28896"
+        },
+        {
+          "ordinal": "K",
+          "title": "Rooted Tree",
+          "url": "https://qoj.ac/contest/4931/problem/28897",
+          "provider_problem_id": "28897"
+        },
+        {
+          "ordinal": "L",
+          "title": "Flowers",
+          "url": "https://qoj.ac/contest/4931/problem/28898",
+          "provider_problem_id": "28898"
+        },
+        {
+          "ordinal": "M",
+          "title": "Interesting Strings",
+          "url": "https://qoj.ac/contest/4931/problem/28899",
+          "provider_problem_id": "28899"
+        }
+      ]
+    }
+  ]
+}

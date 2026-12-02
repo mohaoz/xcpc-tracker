@@ -1,0 +1,184 @@
+{
+  "provider": "qoj",
+  "source_type": "contest_page_browser_accessibility_export",
+  "contests": [
+    {
+      "title": "The 2026 ICPC Asia Wuhan Regional Contest",
+      "url": "https://qoj.ac/contest/4694?v=1",
+      "source_title": "The 2026 ICPC Asia Wuhan Regional Contest",
+      "fetched_url": "https://qoj.ac/contest/4694?v=1",
+      "problems": [
+        {
+          "ordinal": "A",
+          "title": "It Is Late at Night, Remember to Rest",
+          "url": "https://qoj.ac/contest/4694/problem/23656?v=1",
+          "provider_problem_id": "23656"
+        },
+        {
+          "ordinal": "B",
+          "title": "When Does BPE Stop Doubling?",
+          "url": "https://qoj.ac/contest/4694/problem/23657?v=1",
+          "provider_problem_id": "23657"
+        },
+        {
+          "ordinal": "C",
+          "title": "Congruence Equation of Puro",
+          "url": "https://qoj.ac/contest/4694/problem/23658?v=1",
+          "provider_problem_id": "23658"
+        },
+        {
+          "ordinal": "D",
+          "title": "Travel Plan",
+          "url": "https://qoj.ac/contest/4694/problem/23659?v=1",
+          "provider_problem_id": "23659"
+        },
+        {
+          "ordinal": "E",
+          "title": "Coffee Record",
+          "url": "https://qoj.ac/contest/4694/problem/23660?v=1",
+          "provider_problem_id": "23660"
+        },
+        {
+          "ordinal": "F",
+          "title": "Skill Activation Order",
+          "url": "https://qoj.ac/contest/4694/problem/23661?v=1",
+          "provider_problem_id": "23661"
+        },
+        {
+          "ordinal": "G",
+          "title": "Shuffle Playlist",
+          "url": "https://qoj.ac/contest/4694/problem/23662?v=1",
+          "provider_problem_id": "23662"
+        },
+        {
+          "ordinal": "H",
+          "title": "Galaxy War",
+          "url": "https://qoj.ac/contest/4694/problem/23663?v=1",
+          "provider_problem_id": "23663"
+        },
+        {
+          "ordinal": "I",
+          "title": "Karma Gate",
+          "url": "https://qoj.ac/contest/4694/problem/23664?v=1",
+          "provider_problem_id": "23664"
+        },
+        {
+          "ordinal": "J",
+          "title": "Number Game",
+          "url": "https://qoj.ac/contest/4694/problem/23665?v=1",
+          "provider_problem_id": "23665"
+        },
+        {
+          "ordinal": "K",
+          "title": "Salary Adjustment",
+          "url": "https://qoj.ac/contest/4694/problem/23666?v=1",
+          "provider_problem_id": "23666"
+        },
+        {
+          "ordinal": "L",
+          "title": "Jigsaw Puzzle",
+          "url": "https://qoj.ac/contest/4694/problem/23667?v=1",
+          "provider_problem_id": "23667"
+        },
+        {
+          "ordinal": "M",
+          "title": "Empire of Construction",
+          "url": "https://qoj.ac/contest/4694/problem/23668?v=1",
+          "provider_problem_id": "23668"
+        }
+      ]
+    },
+    {
+      "title": "（2026）第七届辽宁省大学生程序设计竞赛 (沈阳)",
+      "url": "https://qoj.ac/contest/4707",
+      "source_title": "（2026）第七届辽宁省大学生程序设计竞赛 (沈阳)",
+      "fetched_url": "https://qoj.ac/contest/4707",
+      "problems": [
+        {
+          "ordinal": "A",
+          "title": "海鸥传说",
+          "url": "https://qoj.ac/contest/4707/problem/25505",
+          "provider_problem_id": "25505"
+        },
+        {
+          "ordinal": "B",
+          "title": "VP 选手的最优解题方案",
+          "url": "https://qoj.ac/contest/4707/problem/25506",
+          "provider_problem_id": "25506"
+        },
+        {
+          "ordinal": "C",
+          "title": "传送门",
+          "url": "https://qoj.ac/contest/4707/problem/25507",
+          "provider_problem_id": "25507"
+        },
+        {
+          "ordinal": "D",
+          "title": "可爱的质数",
+          "url": "https://qoj.ac/contest/4707/problem/25508",
+          "provider_problem_id": "25508"
+        },
+        {
+          "ordinal": "E",
+          "title": "夏日归途",
+          "url": "https://qoj.ac/contest/4707/problem/25509",
+          "provider_problem_id": "25509"
+        },
+        {
+          "ordinal": "F",
+          "title": "咏人不知",
+          "url": "https://qoj.ac/contest/4707/problem/25510",
+          "provider_problem_id": "25510"
+        },
+        {
+          "ordinal": "G",
+          "title": "麻将推推乐",
+          "url": "https://qoj.ac/contest/4707/problem/25511",
+          "provider_problem_id": "25511"
+        },
+        {
+          "ordinal": "H",
+          "title": "海神",
+          "url": "https://qoj.ac/contest/4707/problem/25512",
+          "provider_problem_id": "25512"
+        },
+        {
+          "ordinal": "I",
+          "title": "农历",
+          "url": "https://qoj.ac/contest/4707/problem/25513",
+          "provider_problem_id": "25513"
+        },
+        {
+          "ordinal": "J",
+          "title": "数字谜题",
+          "url": "https://qoj.ac/contest/4707/problem/25514",
+          "provider_problem_id": "25514"
+        },
+        {
+          "ordinal": "K",
+          "title": "显卡",
+          "url": "https://qoj.ac/contest/4707/problem/25515",
+          "provider_problem_id": "25515"
+        },
+        {
+          "ordinal": "L",
+          "title": "情绪波动计划",
+          "url": "https://qoj.ac/contest/4707/problem/25516",
+          "provider_problem_id": "25516"
+        },
+        {
+          "ordinal": "M",
+          "title": "猫猫虫想吃麦香鱼 2",
+          "url": "https://qoj.ac/contest/4707/problem/25517",
+          "provider_problem_id": "25517"
+        },
+        {
+          "ordinal": "N",
+          "title": "奶蛙跳舞的传奇故事",
+          "url": "https://qoj.ac/contest/4707/problem/25518",
+          "provider_problem_id": "25518"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "provider": "qoj",
+  "source_type": "reviewed_contest_page_browser_export",
+  "review": {
+    "status": "approved",
+    "reviewed_by": "Codex",
+    "reviewed_at": "2026-12-02T11:47:24.070Z",
+    "raw_filename": "2026-12-02-shenyang-2019-browser-export.json",
+    "raw_sha256": "2e200d1d9be928090148e77a5502257ca62f530b9ce276a9bb25e0cfeee80148",
+    "input_catalog_sha256": "e905b2bd0ebce924b2c3c18a8f237bd928a4df9875c69f3b4c57e5ca8730ebd7"
+  },
+  "contests": [
+    {
+      "title": "The 2019 ICPC Asia Shenyang Regional Contest",
+      "source_title": "The 2019 ICPC Asia Shenyang Regional Contest",
+      "url": "https://qoj.ac/contest/4931",
+      "fetched_url": "https://qoj.ac/contest/4931",
+      "problems": [
+        {
+          "ordinal": "A",
+          "title": "Leftbest",
+          "url": "https://qoj.ac/contest/4931/problem/28887",
+          "provider_problem_id": "28887"
+        },
+        {
+          "ordinal": "B",
+          "title": "First Date",
+          "url": "https://qoj.ac/contest/4931/problem/28888",
+          "provider_problem_id": "28888"
+        },
+        {
+          "ordinal": "C",
+          "title": "Sequence",
+          "url": "https://qoj.ac/contest/4931/problem/28889",
+          "provider_problem_id": "28889"
+        },
+        {
+          "ordinal": "D",
+          "title": "Quickpow",
+          "url": "https://qoj.ac/contest/4931/problem/28890",
+          "provider_problem_id": "28890"
+        },
+        {
+          "ordinal": "E",
+          "title": "Capture Stars",
+          "url": "https://qoj.ac/contest/4931/problem/28891",
+          "provider_problem_id": "28891"
+        },
+        {
+          "ordinal": "F",
+          "title": "Crossroads",
+          "url": "https://qoj.ac/contest/4931/problem/28892",
+          "provider_problem_id": "28892"
+        },
+        {
+          "ordinal": "G",
+          "title": "Triangulation",
+          "url": "https://qoj.ac/contest/4931/problem/28893",
+          "provider_problem_id": "28893"
+        },
+        {
+          "ordinal": "H",
+          "title": "Points",
+          "url": "https://qoj.ac/contest/4931/problem/28894",
+          "provider_problem_id": "28894"
+        },
+        {
+          "ordinal": "I",
+          "title": "Parallel Network Analysis",
+          "url": "https://qoj.ac/contest/4931/problem/28895",
+          "provider_problem_id": "28895"
+        },
+        {
+          "ordinal": "J",
+          "title": "Graph",
+          "url": "https://qoj.ac/contest/4931/problem/28896",
+          "provider_problem_id": "28896"
+        },
+        {
+          "ordinal": "K",
+          "title": "Rooted Tree",
+          "url": "https://qoj.ac/contest/4931/problem/28897",
+          "provider_problem_id": "28897"
+        },
+        {
+          "ordinal": "L",
+          "title": "Flowers",
+          "url": "https://qoj.ac/contest/4931/problem/28898",
+          "provider_problem_id": "28898"
+        },
+        {
+          "ordinal": "M",
+          "title": "Interesting Strings",
+          "url": "https://qoj.ac/contest/4931/problem/28899",
+          "provider_problem_id": "28899"
+        }
+      ],
+      "target_contest": {
+        "contest_id": "ca1b5147-959b-59c2-8293-792b9eff7097",
+        "title": "The 2019 ICPC Asia Shenyang Regional Contest",
+        "aliases": [
+          "2019 ICPC Asia Shenyang Regional Contest",
+          "2019 ICPC 沈阳区域赛"
+        ],
+        "tags": [
+          "2019",
+          "icpc",
+          "区域赛",
+          "沈阳"
+        ],
+        "start_at": "2019-11-17T01:00:00.000Z",
+        "sources": [
+          {
+            "provider": "qoj",
+            "kind": "contest",
+            "url": "https://qoj.ac/contest/4931",
+            "provider_contest_id": "4931",
+            "source_title": "The 2019 ICPC Asia Shenyang Regional Contest",
+            "label": "QOJ"
+          },
+          {
+            "provider": "rankland",
+            "kind": "standings",
+            "url": "https://rl.algoux.cn/collection/official?rankId=icpc2019shenyang",
+            "provider_contest_id": "srk:official/icpc/icpc2019/icpc2019shenyang.srk.json",
+            "source_title": "2019 ICPC Asia Shenyang Regional Contest",
+            "label": "RankLand",
+            "is_default": true
+          }
+        ]
+      }
+    }
+  ]
+}

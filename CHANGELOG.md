@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.3
+
+- 新增 2026 ICPC 武汉站（13 题）和第七届辽宁省赛（14 题），附完整 QOJ 题单和原赛 RankLand 榜单。
+- 新增辽宁省内组明确牌线 Au/Ag/Cu 9/6/3。武汉站银牌边界存在同解题数、同罚时并列，牌线待核验。两场 Rating 均待逐题匹配。
+- 补录 QOJ 新公开的 2019 ICPC 沈阳站（13 题），与原始 DOMjudge 榜单逐题核对。2026 ICPC 成都站补充完整 Codeforces Gym 镜像。
+
 ## 0.9.2
 
 - 新增 2026 ICPC 成都站、CCPC 女生赛和第 22 届湖南省赛，共 36 题及 36 个核验 Rating；逐题核对完整 QOJ/CF 浏览器题单、固定 SRK 和原赛 RankLand 页面，保留成都 Universal Cup 镜像名称的来源记录。

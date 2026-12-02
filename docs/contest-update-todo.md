@@ -6,6 +6,10 @@
 
 ## 已完成批次
 
+- 2026-12-02 继续按本赛季比赛逐场对账，为 2026 ICPC 成都站补入 [Gym 106799](https://codeforces.com/gym/106799) 的 13 题镜像，并按用户提供的 [QOJ 4931](https://qoj.ac/contest/4931) 补录 2019 ICPC 沈阳站 13 题。历史沈阳题单已与原始 DOMjudge 榜单逐题核对，牌线和 Rating 待核验。目录累计 267 场、3295 题。见[本批次回执](../fixtures/imports/catalog-completion/2026-12-02-season-followup.json)与[赛季待补题单](2026-contests-pending-problem-lists.md)。
+
+- 2026-12-02 补入 ICPC 武汉站（11 月 1 日，13 题）和第七届辽宁省赛（11 月 14 日，14 题），目录累计 266 场、3282 题。辽宁采用省内正式组，Au/Ag/Cu 为 9/6/3。武汉银牌边界第 111、112 名同为 4 题、546 分钟，牌线待核验；两场 XCPC Rating 均缺逐题标题和 CF/QOJ 链接，Rating 暂留空。见[本批次回执](../fixtures/imports/catalog-completion/2026-12-02-wuhan-liaoning.json)和[榜单审核](../fixtures/imports/rankland/2026-12-02-wuhan-liaoning.json)。
+
 - 2026-11-09：新增 ICPC 成都站（2026-10-25，13 题）、CCPC 女生赛（2026-11-01，12 题）和第 22 届湖南省赛（2026-10-25，11 题），共 36 题及 36 个 Rating。完整 QOJ/CF 浏览器题单与固定 SRK、原赛 RankLand 页面逐题核对，累计 264 场、3255 题。成都明确牌线为 6/5/3，湖南为 5/3/1；女生赛的 `submitted` 奖项分母规则尚未支持，保留缺口，不套用估算。见[本批次回执](../fixtures/imports/catalog-completion/2026-11-09-additions.json)和[榜单审核](../fixtures/imports/rankland/2026-11-09-additions.json)。此前待补表中的成都、女生赛日期来自赛程线索，本次以已核验原赛日期为准。
 
 - 2026-11-02：新增 CCPC 长春站、ICPC 西安站，各 13 题，共 26 个 Rating。两场原赛日期均为 2026-10-18，已核验独立 RankLand 页面和逐题 QOJ 映射；当前累计 261 场、3219 题。长春明确牌线为 7/6/4；用户确认西安边界韶关获奖后，补西安明确牌线 4/4/3，见[本批次记录](#2026-11-02-长春西安补录)。

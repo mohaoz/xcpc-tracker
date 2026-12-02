@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-02T11:47:24.070Z",
+  "version": "0.9.3",
+  "input_catalog_sha256": "e905b2bd0ebce924b2c3c18a8f237bd928a4df9875c69f3b4c57e5ca8730ebd7",
+  "output_catalog_sha256": "7299651ae7d682d96a68f99dcb7bafdaeb76e9cf8f6f4bc1ff17a9ed07b70c82",
+  "added_contests": [
+    "ca1b5147-959b-59c2-8293-792b9eff7097"
+  ],
+  "added_problems": 13,
+  "mirrored_contests": [
+    {
+      "contest_id": "60096f8b-c28a-5574-9102-cb63a5e763a1",
+      "contest_url": "https://codeforces.com/gym/106799",
+      "mirrored_problems": 13
+    }
+  ],
+  "historical_problem_review": "../qoj/2026-12-02-shenyang-2019-reviewed.json",
+  "historical_standings_review": "../rankland/2026-12-02-shenyang-2019.json",
+  "season_mirror_review": "../codeforces/2026-12-02-chengdu-mirror-reviewed.json"
+}

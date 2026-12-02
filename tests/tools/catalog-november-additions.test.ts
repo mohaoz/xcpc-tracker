@@ -19,11 +19,10 @@ describe('November 2026 Chengdu, CCPC women and Hunan additions', () => {
     expect(standings.contests[2].browser_export.sha256).toBe(sha256(await readFile('fixtures/imports/codeforces/2026-11-09-hunan-browser-export.json')));
     expect(ratingReview.matches).toHaveLength(36);
     expect(ratingReview.unresolved).toEqual([]);
-    const ids = new Set(receipt.added_contests);
-    const existing = {
-      contests: catalog.contests.filter((c: any) => !ids.has(c.contestId)),
-      problems: catalog.problems.filter((p: any) => !ids.has(p.contestId)),
-    };
+    const contests = catalog.contests.slice(0, receipt.existing_entities_unchanged.contests);
+    const contestIds = new Set(contests.map((contest: { contestId: string }) => contest.contestId));
+    const problems = catalog.problems.filter((problem: { contestId: string }) => contestIds.has(problem.contestId));
+    const existing = { contests, problems };
     expect(existing.contests).toHaveLength(receipt.existing_entities_unchanged.contests);
     expect(existing.problems).toHaveLength(receipt.existing_entities_unchanged.problems);
     expect(sha256(JSON.stringify(existing))).toBe(receipt.existing_entities_sha256);
