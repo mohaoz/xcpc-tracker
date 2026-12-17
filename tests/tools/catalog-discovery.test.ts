@@ -123,6 +123,23 @@ describe("catalog discovery", () => {
     expect(() => normalizeSource("rating", [{ ...fixture.rating[0], problemRating: -1 }])).toThrow(/Invalid/);
   });
 
+  it("normalizes columnar XCPC Rating snapshots identically to legacy arrays", () => {
+    const legacy = normalizeSource("rating", fixture.rating);
+    const fields = ["contestSlug", "alias", "title", "problemUrl", "detailTags", "problemRating"];
+    const contests = Object.fromEntries(
+      fixture.rating.map((row: any) => [row.contestSlug, { contestTitle: row.contestTitle }]),
+    );
+    const columnar = {
+      contests,
+      table: {
+        fields,
+        rows: fixture.rating.map((row: any) => fields.map((field) => row[field] ?? null)),
+      },
+    };
+    expect(normalizeSource("rating", columnar)).toStrictEqual(legacy);
+    expect(() => normalizeSource("rating", { contests: {}, table: { fields, rows: [["only-one"]] } })).toThrow(/Invalid/);
+  });
+
   it("reads Board multilingual titles while retaining raw config and failure history", async () => {
     const entry = Object.values(inputs.board).find((row: any) => row.board_link) as any;
     entry.config.contest_name = {

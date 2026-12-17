@@ -52,9 +52,9 @@ npm run dev --prefix web
 
 `catalog:refresh` 只校验当前正式目录并生成静态资产，不重建或抓取上游。更新数据参见 [scripts/README.md](scripts/README.md)。
 
-手动运行 `npm run catalog:discover` 可发现公开比赛与题单／榜单／Rating 变化，生成待审核列表；不定时运行，也不直接修改或发布目录。使用方式见[发现工具说明](docs/discovery/README.md)。
+手动运行 `npm run catalog:discover` 可发现公开比赛与题单／榜单／Rating 变化，生成待审核列表。自动化同步可使用 `npm run catalog:sync-ci`（并由 `.github/workflows/catalog-auto-sync.yml` 每日定时运行），以 RankLand/SRK 与 XCPCIO Board 为比赛和榜单主源，结合 Universal Cup 公开赛页、XCPC Rating 及可选的 Codeforces 官方 API Key 补齐逐题链接与元数据，通过完整校验后自动向 `main` 提交待审 PR；不抓取受保护的 QOJ 页面。使用方式见[发现工具说明](docs/discovery/README.md)与[维护说明](scripts/README.md)。
 
-`main` 为开发主分支，`release` 标记线上发布版本。所有修改先进入 main，发布时将 release 快进到 main 的同一提交，不再单独修改 release 或产生发布合并提交；未发布时 main 可以领先。两个分支发布时内容一致，网站包含哪些文件由构建决定。推送 release 后 GitHub Actions 自动发布到现有 Pages，使用 `/xcpc-tracker/` 路径和 hash 路由。纯静态运行，不需要本地后端。
+`main` 为开发与发布主分支，`release` 与已发布的线上提交保持一致。所有修改（包括自动同步 PR）合入 `main` 后，GitHub Actions（`.github/workflows/github-pages.yml`）会自动运行全套校验、构建并部署到 GitHub Pages（`/xcpc-tracker/` 路径和 hash 路由），部署成功后自动将 `release` 快进到同一提交，不产生 release 独占改动或合并提交。纯静态运行，不需要本地后端。
 
 ## 测试
 

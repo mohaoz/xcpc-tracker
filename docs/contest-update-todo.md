@@ -6,6 +6,8 @@
 
 ## 已完成批次
 
+- 2026-12-17 通过多源 CI 自动同步补入 2026 ICPC 沈阳区域赛（11 月 15 日，13 题，Universal Cup 公开页 `contest.ucup.ac/contest/4926?v=1` → `QOJ 4926?v=1`），银牌边界第 120、121 名同为 4 题 327 分钟，牌线暂留空；目录累计 268 场、3308 题。同批按上游 SRK `6fb76ce2` 解除 2026 东北地区赛与 2023 广东省赛阻塞，补齐原赛日期、RankLand 榜单及明确牌线（东北 5/4/3、广东 7/5/3）；为 2026 福州邀请赛补入经 SRK 与 XCPC Rating 核验的 QOJ 3784 镜像、13 题标签与 Rating，为 2026 上海市赛、沈阳邀请赛等补挂原赛 RankLand / XCPCIO Board 榜单，并同步 XCPC Rating `BlendRating v2`（+39 新 Rating、刷新 1768 题，自动隔离东北/广东两场未修复的错位标题）。见[本批次回执](../fixtures/imports/auto-sync/2026-12-17-sync-receipt.json)与[QOJ 核验题单](../fixtures/imports/qoj/2026-12-17-shenyang-fuzhou-reviewed.json)。
+
 - 2026-12-02 继续按本赛季比赛逐场对账，为 2026 ICPC 成都站补入 [Gym 106799](https://codeforces.com/gym/106799) 的 13 题镜像，并按用户提供的 [QOJ 4931](https://qoj.ac/contest/4931) 补录 2019 ICPC 沈阳站 13 题。历史沈阳题单已与原始 DOMjudge 榜单逐题核对，牌线和 Rating 待核验。目录累计 267 场、3295 题。见[本批次回执](../fixtures/imports/catalog-completion/2026-12-02-season-followup.json)与[赛季待补题单](2026-contests-pending-problem-lists.md)。
 
 - 2026-12-02 补入 ICPC 武汉站（11 月 1 日，13 题）和第七届辽宁省赛（11 月 14 日，14 题），目录累计 266 场、3282 题。辽宁采用省内正式组，Au/Ag/Cu 为 9/6/3。武汉银牌边界第 111、112 名同为 4 题、546 分钟，牌线待核验；两场 XCPC Rating 均缺逐题标题和 CF/QOJ 链接，Rating 暂留空。见[本批次回执](../fixtures/imports/catalog-completion/2026-12-02-wuhan-liaoning.json)和[榜单审核](../fixtures/imports/rankland/2026-12-02-wuhan-liaoning.json)。
@@ -102,8 +104,8 @@
 - [x] **26-14 秦皇岛邀请赛**（2026-05-24；已补录）
   名称／榜单：[CCPC2026-秦皇岛全国邀请赛暨河北省赛](https://cpc.csgrandeur.cn/outrank/rank?outrank_uuid=88998553-ce66-46ec-a062-1beb357d774c)。已按 [Gym 106695](https://codeforces.com/gym/106695) 补录 13 题（2026-09-28）；尚未审核组别牌线。
 
-- [x] **26-15 东北地区赛**（2026；12题已收录，原赛时间／榜单身份仍待复核）
-  名称／榜单：[第二十届东北地区大学生程序设计竞赛](https://board.xcpcio.com/provincial-contest/2026/northeastern?group=official)。原表 Gym 106551 属于 ICPC 南昌；正确入口已核实为 [QOJ 3934](https://qoj.ac/contest/3934)。用户完整导出A–L已审核；SRK／Rating原赛题号与实题不符，不能沿用其榜单与日期。
+- [x] **26-15 东北地区赛**（2026-05-24；12 题、原赛时间、RankLand 榜单及明确牌线 5/4/3 已核验）
+  名称／榜单：[第二十届东北地区大学生程序设计竞赛](https://rl.algoux.cn/collection/official?rankId=northeastcpc20th)。原表 Gym 106551 属于 ICPC 南昌；正确入口为 [QOJ 3934](https://qoj.ac/contest/3934)。2026-12-07 上游 SRK（`6fb76ce2`）修复题号后已逐题核验一致，2026-12-17 补齐原赛时间、RankLand 榜单与明确牌线；XCPC Rating 错位标题继续隔离。
 
 - [ ] **26-16 CCPC南昌邀请赛**（2026-05-24；已收录待复核）
   名称／榜单：[2026 CCPC 中国大学生程序设计竞赛全国邀请赛（南昌）](https://board.xcpcio.com/ccpc/12th/nanchang-invitational)。原表补题入口待补充；2026-09-28 已核对并同时保留官方 [Gym 106696](https://codeforces.com/gym/106696) 和民间 [Gym 106554](https://codeforces.com/gym/106554)，两套 A–M 逐题映射共用原内部 ID；QOJ 来源仍待核验。
@@ -114,8 +116,8 @@
 - [x] **26-18 山东省赛**（2026-05-24；已补录）
   名称／榜单：[2026 年山东省大学生程序设计竞赛](https://board.xcpcio.com/provincial-contest/2026/shandong?group=official)。补题：[QOJ 3767](https://qoj.ac/contest/3767)。已补录 13 题，内部 ID 为 `965d670a-c551-5dda-a280-33fc2229feaf`。
 
-- [ ] **26-19 福州邀请赛**（2026-05-30；已补录，QOJ 待补查）
-  名称／榜单：[第十三届福建省大学生程序设计竞赛 暨2026年CCPC全国邀请赛（福州）](https://pintia.cn/rankings/2056635464310784000)。补题：[Gym 106565](https://codeforces.com/gym/106565)（原表标 `Gym / QOJ`）。2026-09-08 已补录 A–M 共 13 题及 PTA 榜单，内部 ID 为 `abb72fec-deb3-5d04-9ca3-2b16d6c83ed9`；待补查 QOJ 来源。
+- [x] **26-19 福州邀请赛**（2026-05-30；已补全 CF/QOJ 双源、13 题标签与 Rating）
+  名称／榜单：[第十三届福建省大学生程序设计竞赛 暨2026年CCPC全国邀请赛（福州）](https://rl.algoux.cn/collection/official?rankId=ccpc2026invitational-fuzhou)。补题：[Gym 106565](https://codeforces.com/gym/106565)、[QOJ 3784](https://qoj.ac/contest/3784)。2026-09-08 已补录 A–M 共 13 题，2026-12-17 核对 SRK 与 XCPC Rating 补入 QOJ 3784 映射、I 题中文别名「限号出行」及 13 题标签与 Rating。
 
 - [ ] **26-20 四川省赛**（2026-05-31；已收录待复核）
   名称／榜单：[第十八届四川省大学生程序设计竞赛](https://board.xcpcio.com/provincial-contest/2026/sichuan?group=official)。补题：[Gym 106570](https://codeforces.com/gym/106570)（原表标 `Gym / QOJ`）。catalog 已有 12 题；复核题单并补查 QOJ 映射。

@@ -15,13 +15,13 @@ if(!/^[a-f0-9]{40}$/.test(head.sha))throw new Error('Invalid upstream revision')
 if(!offline)await download(`https://raw.githubusercontent.com/algoux/srk-collection/${head.sha}/official/config.yaml`,resolve(cache,'config.yaml'));
 const index=parseIndex(await readFile(resolve(cache,'config.yaml'),'utf8'));
 const collection=await get('https://rl.algoux.cn/api/v2/public/collections/official','collection.json');
-await get('https://board.xcpcio.com/data/index/contest_list.json','board-index.json');
+await get('https://board-data.xcpcio.com/data/index/contest_list.json','board-index.json');
 const audit=[];
 const boardConfigs=new Map();
 function boardConfig(c,source) {
   if(!boardConfigs.has(c.contestId)) {
     const path=new URL(source.url).pathname.replace(/^\/+|\/+$/g,'');
-    boardConfigs.set(c.contestId,get(`https://board.xcpcio.com/data/${path}/config.json`,`board/${c.contestId}/config.json`));
+    boardConfigs.set(c.contestId,get(`https://board-data.xcpcio.com/data/${path}/config.json`,`board/${c.contestId}/config.json`));
   }
   return boardConfigs.get(c.contestId);
 }
@@ -63,7 +63,7 @@ await parallel(tasks,async({c,source})=>{
       if(config.problems.map(p=>p.label).join()!==c.problemIds.map(id=>catalog.problems.find(p=>p.problemId===id)?.ordinal).join())throw new Error('Problem ordinals mismatch');
       // RankLand remains the preferred source after migration. Board is a gap fallback.
       if(!c.awardCutoffs&&!c.estimatedAwardCutoffs) {
-        const [teams,runs]=await Promise.all(['team','run'].map(k=>get(`https://board.xcpcio.com/data/${path}/${k}.json`,`board/${c.contestId}/${k}.json`)));
+        const [teams,runs]=await Promise.all(['team','run'].map(k=>get(`https://board-data.xcpcio.com/data/${path}/${k}.json`,`board/${c.contestId}/${k}.json`)));
         row.board=calculateBoardAwards(config,Array.isArray(teams)?teams:Object.values(teams),Array.isArray(runs)?runs:Object.values(runs));
       }
     }

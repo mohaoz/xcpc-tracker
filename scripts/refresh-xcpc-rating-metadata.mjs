@@ -1,6 +1,6 @@
 import {readFile} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
-import {applyRating,inspectRating} from './import-xcpc-rating.mjs';
+import {applyRating,inspectRating,normalizeRatingSnapshot} from './import-xcpc-rating.mjs';
 import {atomicJson,readJson,sha256,problemIdentity} from './source-import-lib.mjs';
 
 const identity=m=>`${m.contest_slug}:${m.ordinal}`;
@@ -15,7 +15,7 @@ function indexRows(rows) {
 }
 export function refreshRatingMetadata(catalog,previousRaw,currentRaw,history) {
   const previousHash=sha256(previousRaw),currentHash=sha256(currentRaw);
-  const oldRows=indexRows(JSON.parse(previousRaw)),rows=indexRows(JSON.parse(currentRaw));
+  const oldRows=indexRows(normalizeRatingSnapshot(JSON.parse(previousRaw))),rows=indexRows(normalizeRatingSnapshot(JSON.parse(currentRaw)));
   const inspected=inspectRating(catalog,[...rows.values()]);
   const output=applyRating(catalog,inspected);
   const byProblem=new Map(),owners=new Map(),previousValues=new Map();

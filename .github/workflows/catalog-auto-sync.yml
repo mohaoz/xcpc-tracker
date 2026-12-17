@@ -1,0 +1,113 @@
+name: Catalog Auto Sync
+
+on:
+  schedule:
+    # Daily at 02:00 UTC (10:00 UTC+8)
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+    inputs:
+      refresh_ratings:
+        description: 'Refresh existing XCPC Rating-owned numeric values (e.g. BlendRating model updates)'
+        required: false
+        default: false
+        type: boolean
+      bump_version:
+        description: 'Bump patch version when catalog changes'
+        required: false
+        default: true
+        type: boolean
+      ucup_season:
+        description: 'Universal Cup season number to inspect'
+        required: false
+        default: '5'
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: catalog-auto-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            web/package-lock.json
+
+      - name: Install tooling dependencies
+        run: npm ci
+
+      - name: Install frontend dependencies
+        run: npm ci --prefix web
+
+      - name: Run multi-source catalog sync
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CF_API_KEY: ${{ secrets.CF_API_KEY }}
+          CF_API_SECRET: ${{ secrets.CF_API_SECRET }}
+        run: |
+          RECEIPT_PATH="fixtures/imports/auto-sync/$(date -u +%Y-%m-%d)-sync-receipt.json"
+          ARGS="--apply --report tmp/sync-ci/pr-body.md --receipt $RECEIPT_PATH --receipt-reviewer github-actions[bot] --ucup-season ${{ inputs.ucup_season || '5' }}"
+          if [ "${{ inputs.bump_version }}" != "false" ]; then
+            ARGS="$ARGS --bump-version"
+          fi
+          if [ "${{ inputs.refresh_ratings }}" = "true" ]; then
+            ARGS="$ARGS --refresh-ratings"
+          fi
+          npm run catalog:sync-ci -- $ARGS
+
+      - name: Check for catalog changes
+        id: diff
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+          if [ -f tmp/sync-ci/pr-body.md ]; then
+            cat tmp/sync-ci/pr-body.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Validate full release build before opening PR
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          npm run deploy:build
+          npm run build --prefix web -- --mode github-pages
+          node scripts/check-production-assets.mjs
+
+      - name: Create or update pull request
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          BRANCH="bot/catalog-sync"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add catalog/default-catalog.min.json package.json package-lock.json web/package.json web/package-lock.json fixtures/imports/auto-sync/
+          VERSION="$(node -p "require('./package.json').version")"
+          git commit -m "chore(catalog): automated upstream sync (v${VERSION})"
+          git push --force-with-lease origin "$BRANCH"
+
+          EXISTING_PR="$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')"
+          TITLE="chore(catalog): 自动同步比赛目录更新 (v${VERSION})"
+          if [ -n "$EXISTING_PR" ]; then
+            gh pr edit "$EXISTING_PR" --title "$TITLE" --body-file tmp/sync-ci/pr-body.md
+          else
+            gh pr create --base main --head "$BRANCH" --title "$TITLE" --body-file tmp/sync-ci/pr-body.md
+          fi

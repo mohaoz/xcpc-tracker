@@ -20,7 +20,7 @@ await parallel(targets,async({c,field,value})=>{
     } else if(value.sourceProvider==='xcpcio_board') {
       const url=new URL(value.sourceUrl),path=url.pathname.replace(/^\/+|\/+$/g,'');
       const config=await readJson(`${cache}/board/${c.contestId}/config.json`);
-      if(!offline)await download(`https://board.xcpcio.com/data/${path}/team.json`,`${cache}/board/${c.contestId}/eligibility-team.json`);
+      if(!offline)await download(`https://board-data.xcpcio.com/data/${path}/team.json`,`${cache}/board/${c.contestId}/eligibility-team.json`);
       const raw=await readFile(`${cache}/board/${c.contestId}/eligibility-team.json`);row.sha256=sha256(raw);
       const data=JSON.parse(raw),teams=Array.isArray(data)?data:Object.entries(data).map(([id,t])=>({id,...t}));
       const invitation=Object.entries(config.group??{}).filter(([,name])=>/邀请|invitational/i.test(String(name)));

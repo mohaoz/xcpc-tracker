@@ -185,7 +185,7 @@ if (!boardPath) {
   printUsageAndExit();
 }
 
-const baseUrl = `https://board.xcpcio.com/data/${boardPath}`;
+const baseUrl = `https://board-data.xcpcio.com/data/${boardPath}`;
 const [config, teams, runs] = await Promise.all([
   fetchJson(`${baseUrl}/config.json`),
   fetchJson(`${baseUrl}/team.json`),

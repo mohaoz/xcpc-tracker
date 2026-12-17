@@ -4,7 +4,7 @@ import fs from "node:fs/promises";
 import {calculateBoardAwards} from "./xcpcio-gap-awards.mjs";
 
 const DEFAULT_CATALOG_PATH = "catalog/default-catalog.min.json";
-const DEFAULT_BOARD_INDEX_URL = "https://board.xcpcio.com/data/index/contest_list.json";
+const DEFAULT_BOARD_INDEX_URL = "https://board-data.xcpcio.com/data/index/contest_list.json";
 const DEFAULT_RAW_OUTPUT_PATH = "data/xcpcio-board-raw.json";
 const DEFAULT_NORMALIZED_OUTPUT_PATH = "data/xcpcio-board-contests.json";
 const DEFAULT_CUTOFFS_OUTPUT_PATH = "data/xcpcio-board-award-cutoffs.json";
@@ -617,7 +617,7 @@ async function fetchAwardCutoffs(match) {
   const existing=catalog.contests.find(c=>c.contestId===match.contest_id);
   if(existing?.sources?.some(s=>s.kind==="award_rules"))throw new Error("Contest has separately reviewed primary award rules; automatic Board replacement requires explicit review");
   const boardPath = toBoardPath(match.suggested_source.provider_contest_id ?? match.suggested_source.url);
-  const baseUrl = `https://board.xcpcio.com/data/${boardPath}`;
+  const baseUrl = `https://board-data.xcpcio.com/data/${boardPath}`;
   const [config, teams, runs] = await Promise.all([
     fetchJson(`${baseUrl}/config.json`),
     fetchJson(`${baseUrl}/team.json`),

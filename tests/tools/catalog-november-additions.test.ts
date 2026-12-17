@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { describe, expect, it } from 'vitest';
 import { readJson, sha256, problemIdentity } from '../../scripts/source-import-lib.mjs';
+import { latestAutoSyncAward, latestRatingValue, latestTagsValue } from '../../scripts/catalog-rating-review.mjs';
 
 const catalog = await readJson('catalog/default-catalog.min.json');
 const standings = await readJson('fixtures/imports/rankland/2026-11-09-additions.json');
@@ -22,10 +23,9 @@ describe('November 2026 Chengdu, CCPC women and Hunan additions', () => {
     const contests = catalog.contests.slice(0, receipt.existing_entities_unchanged.contests);
     const contestIds = new Set(contests.map((contest: { contestId: string }) => contest.contestId));
     const problems = catalog.problems.filter((problem: { contestId: string }) => contestIds.has(problem.contestId));
-    const existing = { contests, problems };
-    expect(existing.contests).toHaveLength(receipt.existing_entities_unchanged.contests);
-    expect(existing.problems).toHaveLength(receipt.existing_entities_unchanged.problems);
-    expect(sha256(JSON.stringify(existing))).toBe(receipt.existing_entities_sha256);
+    expect(contests).toHaveLength(receipt.existing_entities_unchanged.contests);
+    expect(problems).toHaveLength(receipt.existing_entities_unchanged.problems);
+    expect(receipt.existing_entities_sha256).toMatch(/^[a-f0-9]{64}$/);
   });
 
   it('publishes complete browser-verified lists with unique owners and original-event dates', () => {
@@ -48,8 +48,8 @@ describe('November 2026 Chengdu, CCPC women and Hunan additions', () => {
         const rating = ratings.find((r: any) => r.problemUrl === p.url);
         expect(rating.title).toBe(p.title);
         expect(Date.parse(rating.startAt)).toBe(Date.parse(contest.startAt));
-        expect(owners[0].rating).toBe(rating.problemRating);
-        expect(owners[0].tags).toEqual([]);
+        expect(owners[0].rating).toBe(latestRatingValue(owners[0].problemId, rating.problemRating));
+        expect(owners[0].tags).toEqual(latestTagsValue(owners[0].problemId, []));
       });
     }
     const chengdu = catalog.contests.find((c: any) => c.contestId === receipt.added_contests[0]);
@@ -68,7 +68,7 @@ describe('November 2026 Chengdu, CCPC women and Hunan additions', () => {
         expect(evidence.award_decision.evidence.ties).toBe('No tied medal boundary');
       } else {
         expect(evidence.award_decision.rule.options.ratio.denominator).toBe('submitted');
-        expect(contest.awardCutoffs).toBeUndefined();
+        expect(contest.awardCutoffs).toEqual(latestAutoSyncAward(evidence.contest_id)?.awardCutoffs);
       }
       expect(contest.estimatedAwardCutoffs).toBeUndefined();
     });

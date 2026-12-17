@@ -1,0 +1,274 @@
+{
+  "provider": "qoj",
+  "source_type": "reviewed_public_multi_source_export",
+  "review": {
+    "status": "approved",
+    "reviewed_by": "Antigravity (CI multi-source sync)",
+    "reviewed_at": "2026-12-17T14:56:57.816Z",
+    "srk_commit_sha": "8b95a73ca41bc28e8b7815e0d43e20119576f91f",
+    "input_catalog_sha256": "9801cd05a51546924f58ad62af25ad88e02698be9f92417c496ac16903174f53"
+  },
+  "contests": [
+    {
+      "title": "The 2026 ICPC Asia Shenyang Regional Contest",
+      "url": "https://qoj.ac/contest/4926?v=1",
+      "source_title": "The 2026 ICPC Asia Shenyang Regional Contest",
+      "source_evidence": "Public Universal Cup contest page https://contest.ucup.ac/contest/4926?v=1 verified against RankLand icpc2026shenyang",
+      "problems": [
+        {
+          "ordinal": "A",
+          "title": "Minimalism",
+          "url": "https://qoj.ac/contest/4926/problem/25334?v=1",
+          "provider_problem_id": "25334"
+        },
+        {
+          "ordinal": "B",
+          "title": "Oddly Covered",
+          "url": "https://qoj.ac/contest/4926/problem/25335?v=1",
+          "provider_problem_id": "25335"
+        },
+        {
+          "ordinal": "C",
+          "title": "To Cache, or Not to Cache",
+          "url": "https://qoj.ac/contest/4926/problem/25336?v=1",
+          "provider_problem_id": "25336"
+        },
+        {
+          "ordinal": "D",
+          "title": "Prefix Extrema",
+          "url": "https://qoj.ac/contest/4926/problem/25337?v=1",
+          "provider_problem_id": "25337"
+        },
+        {
+          "ordinal": "E",
+          "title": "Scratch Your Way Up",
+          "url": "https://qoj.ac/contest/4926/problem/25338?v=1",
+          "provider_problem_id": "25338"
+        },
+        {
+          "ordinal": "F",
+          "title": "MEX Removal",
+          "url": "https://qoj.ac/contest/4926/problem/25339?v=1",
+          "provider_problem_id": "25339"
+        },
+        {
+          "ordinal": "G",
+          "title": "Winding Number",
+          "url": "https://qoj.ac/contest/4926/problem/25340?v=1",
+          "provider_problem_id": "25340"
+        },
+        {
+          "ordinal": "H",
+          "title": "Perfect Puzzle",
+          "url": "https://qoj.ac/contest/4926/problem/25341?v=1",
+          "provider_problem_id": "25341"
+        },
+        {
+          "ordinal": "I",
+          "title": "Average Game",
+          "url": "https://qoj.ac/contest/4926/problem/25342?v=1",
+          "provider_problem_id": "25342"
+        },
+        {
+          "ordinal": "J",
+          "title": "Lupus I",
+          "url": "https://qoj.ac/contest/4926/problem/25343?v=1",
+          "provider_problem_id": "25343"
+        },
+        {
+          "ordinal": "K",
+          "title": "Lupus II",
+          "url": "https://qoj.ac/contest/4926/problem/25344?v=1",
+          "provider_problem_id": "25344"
+        },
+        {
+          "ordinal": "L",
+          "title": "Picky Editor I",
+          "url": "https://qoj.ac/contest/4926/problem/25345?v=1",
+          "provider_problem_id": "25345"
+        },
+        {
+          "ordinal": "M",
+          "title": "Picky Editor II",
+          "url": "https://qoj.ac/contest/4926/problem/25346?v=1",
+          "provider_problem_id": "25346"
+        }
+      ],
+      "target_contest": {
+        "contest_id": "8e482662-e6ab-504f-9152-6fbd6eea4220",
+        "title": "「华为杯」第 51 届 ICPC 国际大学生程序设计竞赛区域赛沈阳站",
+        "aliases": [
+          "The 2026 ICPC Asia Shenyang Regional Contest"
+        ],
+        "tags": [
+          "2026",
+          "icpc",
+          "区域赛",
+          "沈阳"
+        ],
+        "start_at": "2026-11-15T01:00:00.000Z",
+        "sources": [
+          {
+            "provider": "qoj",
+            "kind": "contest",
+            "url": "https://qoj.ac/contest/4926?v=1",
+            "provider_contest_id": "4926",
+            "source_title": "The 2026 ICPC Asia Shenyang Regional Contest",
+            "label": "QOJ"
+          },
+          {
+            "provider": "rankland",
+            "kind": "standings",
+            "url": "https://rl.algoux.cn/collection/official?rankId=icpc2026shenyang",
+            "provider_contest_id": "srk:official/icpc/icpc2026/icpc2026shenyang.srk.json",
+            "source_title": "「华为杯」第 51 届 ICPC 国际大学生程序设计竞赛区域赛沈阳站",
+            "label": "RankLand",
+            "is_default": true
+          }
+        ],
+        "notes": null
+      }
+    },
+    {
+      "title": "第十三届福建省大学生程序设计竞赛 暨2026年CCPC全国邀请赛（福州）",
+      "url": "https://qoj.ac/contest/3784",
+      "source_title": "第十三届福建省大学生程序设计竞赛 暨2026年CCPC全国邀请赛（福州）",
+      "source_evidence": "RankLand SRK official/ccpc/ccpc2026/ccpc2026invitational-fuzhou.srk.json (commit 8b95a73c) and XCPC Rating 13/13 title match with CF 106565",
+      "problems": [
+        {
+          "ordinal": "A",
+          "title": "贝贝拯救FJCPC",
+          "url": "https://qoj.ac/contest/3784/problem/18355",
+          "provider_problem_id": "18355"
+        },
+        {
+          "ordinal": "B",
+          "title": "排考场",
+          "url": "https://qoj.ac/contest/3784/problem/18356",
+          "provider_problem_id": "18356"
+        },
+        {
+          "ordinal": "C",
+          "title": "Of course，宁宁",
+          "url": "https://qoj.ac/contest/3784/problem/18357",
+          "provider_problem_id": "18357"
+        },
+        {
+          "ordinal": "D",
+          "title": "哦 搞错了",
+          "url": "https://qoj.ac/contest/3784/problem/18358",
+          "provider_problem_id": "18358"
+        },
+        {
+          "ordinal": "E",
+          "title": "胖虎与线段树",
+          "url": "https://qoj.ac/contest/3784/problem/18359",
+          "provider_problem_id": "18359"
+        },
+        {
+          "ordinal": "F",
+          "title": "青青草原扛把子",
+          "url": "https://qoj.ac/contest/3784/problem/18360",
+          "provider_problem_id": "18360"
+        },
+        {
+          "ordinal": "G",
+          "title": "变幻自在",
+          "url": "https://qoj.ac/contest/3784/problem/18361",
+          "provider_problem_id": "18361"
+        },
+        {
+          "ordinal": "H",
+          "title": "抱歉，这没有集美",
+          "url": "https://qoj.ac/contest/3784/problem/18362",
+          "provider_problem_id": "18362"
+        },
+        {
+          "ordinal": "I",
+          "title": "限号出行",
+          "url": "https://qoj.ac/contest/3784/problem/18363",
+          "provider_problem_id": "18363"
+        },
+        {
+          "ordinal": "J",
+          "title": "高级程序设计",
+          "url": "https://qoj.ac/contest/3784/problem/18364",
+          "provider_problem_id": "18364"
+        },
+        {
+          "ordinal": "K",
+          "title": "高阶情景口语",
+          "url": "https://qoj.ac/contest/3784/problem/18365",
+          "provider_problem_id": "18365"
+        },
+        {
+          "ordinal": "L",
+          "title": "蛇小弟与奶龙",
+          "url": "https://qoj.ac/contest/3784/problem/18366",
+          "provider_problem_id": "18366"
+        },
+        {
+          "ordinal": "M",
+          "title": "夜空之猴",
+          "url": "https://qoj.ac/contest/3784/problem/18367",
+          "provider_problem_id": "18367"
+        }
+      ],
+      "target_contest": {
+        "contest_id": "abb72fec-deb3-5d04-9ca3-2b16d6c83ed9",
+        "title": "第十三届福建省大学生程序设计竞赛暨2026年CCPC全国邀请赛（福州）",
+        "aliases": [
+          "2026 CCPC 福州邀请赛",
+          "2026 福建省赛",
+          "2026 National Invitational of CCPC (Fujian), The 13th Fujian Collegiate Programming Contest",
+          "第十三届福建省大学生程序设计竞赛 暨2026年CCPC全国邀请赛（福州）"
+        ],
+        "tags": [
+          "2026",
+          "ccpc",
+          "省赛",
+          "邀请赛",
+          "福建",
+          "福州"
+        ],
+        "start_at": "2026-05-30T04:00:00.000Z",
+        "sources": [
+          {
+            "provider": "codeforces",
+            "kind": "contest",
+            "url": "https://codeforces.com/gym/106565",
+            "provider_contest_id": "106565",
+            "source_title": "2026 National Invitational of CCPC (Fujian), The 13th Fujian Collegiate Programming Contest",
+            "label": "Codeforces Gym"
+          },
+          {
+            "provider": "pintia",
+            "kind": "standings",
+            "url": "https://pintia.cn/rankings/2056635464310784000",
+            "provider_contest_id": "2056635464310784000",
+            "source_title": "第十三届福建省大学生程序设计竞赛暨2026年CCPC全国邀请赛（福州）",
+            "label": "PTA 榜单"
+          },
+          {
+            "provider": "rankland",
+            "kind": "standings",
+            "url": "https://rl.algoux.cn/collection/official?rankId=ccpc2026invitational-fuzhou",
+            "provider_contest_id": "srk:official/ccpc/ccpc2026/ccpc2026invitational-fuzhou.srk.json",
+            "source_title": "第十三届福建省大学生程序设计竞赛 暨2026年CCPC全国邀请赛（福州）",
+            "label": "RankLand",
+            "is_default": true
+          },
+          {
+            "provider": "qoj",
+            "kind": "contest",
+            "url": "https://qoj.ac/contest/3784",
+            "provider_contest_id": "3784",
+            "source_title": "第十三届福建省大学生程序设计竞赛 暨2026年CCPC全国邀请赛（福州）",
+            "label": "QOJ"
+          }
+        ],
+        "notes": null
+      }
+    }
+  ]
+}

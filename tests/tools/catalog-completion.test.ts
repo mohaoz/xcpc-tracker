@@ -1,16 +1,14 @@
 import { describe, expect, it } from "vitest";
 import { normalizeTitle, problemIdentity, readJson } from "../../scripts/source-import-lib.mjs";
 import { latestAwardValue, stage2AwardReview } from "../../scripts/catalog-award-review.mjs";
+import { latestAutoSyncAward, latestAutoSyncDate, latestAutoSyncStandings, latestRatingValue } from "../../scripts/catalog-rating-review.mjs";
 
 // Reviewed completion receipts must match the published canonical catalog.
 const catalog = await readJson("catalog/default-catalog.min.json");
 const review = await readJson("fixtures/imports/rankland/2026-10-01-completion.json");
 const rating = await readJson("fixtures/imports/xcpc-rating/2026-10-01-review.json");
 const ratingRefresh = await readJson("fixtures/imports/xcpc-rating/2026-10-01-full-refresh.json");
-const latestRating = (id: string, value: unknown) => {
-  const row = ratingRefresh.rating_changes.find((r: any) => r.problem_id === id);
-  return row ? row.value ?? undefined : value;
-};
+const latestRating = (id: string, value: unknown) => latestRatingValue(id, value);
 const contests = new Map<string, any>(catalog.contests.map((c: any) => [c.contestId, c]));
 const problems = new Map<string, any>(catalog.problems.map((p: any) => [p.problemId, p]));
 const key = (r: any) => `${r.contest_id}:${r.field}`;
@@ -177,7 +175,7 @@ describe("full XCPC Rating refresh", () => {
 
   it("rating changes are published and direct-source conflicts are withdrawn", () => {
     for (const row of ratingRefresh.rating_changes) {
-      expect(problems.get(row.problem_id).rating).toBe(row.value ?? undefined);
+      expect(problems.get(row.problem_id).rating).toBe(latestRating(row.problem_id, row.value ?? undefined));
       if (row.action === "withdraw_conflict") {
         expect(new Set(row.sources.map((s: any) => s.value)).size).toBeGreaterThan(1);
         expect(row.previous_evidence.some((s: any) => s.value === row.previous_value)).toBe(true);
@@ -249,9 +247,18 @@ describe("additional primary awards, CCPC presets and QOJ standings receipts", (
         expect(contest.awardCutoffs.source).toBe("explicit");
       } else {
         expect(url).toBe("https://qoj.ac/contest/3934");
-        expect(contest.awardCutoffs).toBe(undefined);
-        expect(contest.startAt).toBe(null);
-        expect(contest.sources.some((s: any) => s.provider === "rankland")).toBe(false);
+        const resolvedStandings = latestAutoSyncStandings(row.contest_id);
+        const resolvedDate = latestAutoSyncDate(row.contest_id);
+        const resolvedAward = latestAutoSyncAward(row.contest_id);
+        if (resolvedStandings && resolvedDate && resolvedAward) {
+          expect(contest.awardCutoffs?.source).toBe("explicit");
+          expect(contest.startAt).toBe(resolvedDate.startAt);
+          expect(contest.sources.some((s: any) => s.provider === "rankland" && s.url === resolvedStandings.pageUrl)).toBe(true);
+        } else {
+          expect(contest.awardCutoffs).toBe(undefined);
+          expect(contest.startAt).toBe(null);
+          expect(contest.sources.some((s: any) => s.provider === "rankland")).toBe(false);
+        }
       }
     }
   });

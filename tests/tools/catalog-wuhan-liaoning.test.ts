@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { expect, it } from 'vitest';
 import { problemIdentity, readJson, sha256 } from '../../scripts/source-import-lib.mjs';
+import { latestAutoSyncAward, latestRatingValue } from '../../scripts/catalog-rating-review.mjs';
 
 const catalog = await readJson('catalog/default-catalog.min.json');
 const standings = await readJson('fixtures/imports/rankland/2026-12-02-wuhan-liaoning.json');
@@ -36,7 +37,7 @@ it('preserves complete and versioned QOJ mappings from the reviewed contest page
       const problemId = contest.problemIds[index];
       const problem = catalog.problems.find((item: { problemId: string }) => item.problemId === problemId);
       expect(problem).toMatchObject({ title: row.title, ordinal: row.ordinal });
-      expect(problem.rating).toBeUndefined();
+      expect(problem.rating).toBe(latestRatingValue(problemId, undefined));
       expect(catalogSources.get(problemIdentity(row.url)!)).toEqual([{ url: row.url, problemId }]);
     }
   }
@@ -49,7 +50,8 @@ it('records the provincial group award and withholds the tied Wuhan boundary', (
   const silverBoundary = wuhan.award_decision.boundary_rows[1];
   expect(silverBoundary.at.solved).toBe(silverBoundary.next.solved);
   expect(silverBoundary.at.penalty).toBe(silverBoundary.next.penalty);
-  expect(wuhanContest.awardCutoffs).toBeUndefined();
+  const resolvedWuhanAward = latestAutoSyncAward(wuhan.contest_id);
+  expect(wuhanContest.awardCutoffs).toEqual(resolvedWuhanAward?.awardCutoffs);
   expect(wuhanContest.estimatedAwardCutoffs).toBeUndefined();
 
   expect(liaoning.award_decision.group.marker).toBe('official');

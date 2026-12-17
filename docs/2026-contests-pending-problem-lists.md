@@ -12,6 +12,8 @@
 
 2026-12-02 已补入 ICPC 武汉站和第七届辽宁省赛，共 27 题。下表记录尚待核验的题单及后续赛程，已完赛场次以原赛正式赛日期为准。见[本批次题单审核](../fixtures/imports/qoj/2026-12-02-wuhan-liaoning-reviewed.json)。
 
+2026-12-17 通过多源 CI 自动同步补入 ICPC 沈阳区域赛（2026-11-15，13 题，`QOJ 4926?v=1`，由 Universal Cup Stage 9 公开页与原赛 RankLand 榜单交叉核验），移出下表；同批解除 2026 东北地区赛榜单/牌线阻塞，补齐福州邀请赛（QOJ 3784）的 QOJ 镜像，并将已完赛的 ICPC 上海区域赛移入下表待补题单。见[本批次回执](../fixtures/imports/auto-sync/2026-12-17-sync-receipt.json)。
+
 同日复查了 2026 ICPC 东亚区和 CCPC 第 12 届已完赛场次。三场全国／东亚区网络预选赛、ICPC 西安／成都／武汉、CCPC 长春和女生专场均已收录。成都已补 CF 镜像；QOJ 4931 对应另行补录的 2019 ICPC 沈阳站。赛季范围和日期以[ICPC 北京总部](https://icpc.pku.edu.cn/tzgg/)、[CCPC 组委会](https://ccpc.io/event)和原赛榜单为准，逐题入口核对 [QOJ 东亚区归档](https://qoj.ac/category/763)、[Codeforces Gym](https://codeforces.com/gyms)和 [XCPC Rating](https://hei-maom.github.io/xcpcrating/#/problems)。
 
 ## 已完赛，待核验可追踪题单
@@ -26,17 +28,16 @@
 | 2026-06-07 | 2026 CCPC 中国大学生程序设计竞赛全国邀请赛（贵州）暨贵州省赛 - 正式赛 | Gym 线索 695551 尚无可核验完整题单。[XCPCIO Board](https://board.xcpcio.com/ccpc/12th/guizhou-invitational) |
 | 2026-11-08 | ICPC 南京区域赛 | 正式榜 A–M，待逐题标题及 CF/QOJ 链接。[XCPCIO Board](https://board.xcpcio.com/icpc/51st/nanjing) · [RankLand](https://rl.algoux.cn/ranklist/icpc2026nanjing) |
 | 2026-11-08 | CCPC 乐山站 | 正式榜 A–M，已有题名，待 CF/QOJ 链接。[CCPC 原赛榜](https://rank.iccpc.cn/r/6503f86d-8281-4d33-9da0-b41e6fff4726) · [RankLand](https://rl.algoux.cn/ranklist/ccpc2026leshan) |
-| 2026-11-15 | ICPC 沈阳区域赛 | 正式榜 A–M。QOJ 4696 是热身赛。Universal Cup 赛历列出 11 月 28 日重现，12 月 2 日复查时补题栏为空。[RankLand](https://rl.algoux.cn/ranklist/icpc2026shenyang) · [Universal Cup](https://ucup.ac/#problem-set-sources-for-stages-912) |
-| 2026-11-15 | CCPC 荆州站 | 正式榜 A–N，已有题名。Universal Cup 计划 12 月 12 日重现，待 CF/QOJ 链接。[RankLand](https://rl.algoux.cn/ranklist/ccpc2026jingzhou) · [Universal Cup](https://ucup.ac/#problem-set-sources-for-stages-912) |
+| 2026-11-15 | CCPC 荆州站 | 正式榜 A–N，已有题名。Universal Cup Stage 11 已于 12 月 12 日重现，12 月 17 日复查时补题栏仍为空。[RankLand](https://rl.algoux.cn/ranklist/ccpc2026jingzhou) · [Universal Cup](https://ucup.ac/) |
 | 2026-11-22 | CCPC 厦门站 | 正式榜 A–M，已有题名，待 CF/QOJ 链接。[RankLand](https://rl.algoux.cn/ranklist/ccpc2026xiamen) |
 | 2026-11-28 | CCPC 高职专场 | 正赛已结束，阿兔编程公开 12 题补题赛，待 CF/QOJ 镜像。[阿兔编程](https://atuer.cn/contest/6b0aa18b1147a2369fe4bfa4) |
-| 2026-11-29 | CCPC 新疆赛 | 已有牛客正赛和重现赛，待 CF/QOJ 镜像。[牛客](https://ac.nowcoder.com/acm/contest/145110) |
+| 2026-11-29 | CCPC 新疆赛 | 已有牛客正赛和重现赛及原赛 RankLand 榜单，待 CF/QOJ 镜像。[牛客](https://ac.nowcoder.com/acm/contest/145110) · [RankLand](https://rl.algoux.cn/ranklist/xjccpc2026) |
+| 2026-12-06 | ICPC 上海区域赛 | 正式榜 A–M，待逐题标题及 CF/QOJ 链接。[XCPCIO Board](https://board.xcpcio.com/icpc/51st/shanghai) · [RankLand](https://rl.algoux.cn/ranklist/icpc2026shanghai) |
 
 ## 后续赛程
 
 | 日期 | 比赛 | 已知来源与进度 |
 | --- | --- | --- |
-| 2026-12-05–06 | ICPC 上海区域赛 | [ICPC 北京总部公告](https://icpc.pku.edu.cn/tzgg/) |
 | 2026-12-19–20 | ICPC 南昌区域赛 | 正式赛 12 月 20 日。[更新后的参赛指南](https://icpc.pku.edu.cn/tzgg/bd2cec641fa04d9884104c6509261186.htm) |
 | 2027-01-09–10 | ICPC 香港区域赛 | [ICPC 北京总部公告](https://icpc.pku.edu.cn/tzgg/) |
 | 2027-01-26–28 | ICPC 东亚区决赛（EC-Final 2026） | [XCPC Link](https://xcpc.link/) |

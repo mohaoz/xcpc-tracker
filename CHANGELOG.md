@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.4
+
+- 新增 2026 ICPC 沈阳区域赛（13 题），由 Universal Cup 公开赛页（`contest.ucup.ac/contest/4926?v=1`）核验 QOJ 4926 逐题映射并挂接原赛 RankLand 榜单；银牌边界第 120、121 名同为 4 题、327 分钟，牌线暂留空。
+- 解除上游 SRK 12-07 修复（`6fb76ce2`）后的两场历史阻塞：为 2026 第二十届东北地区赛补齐原赛日期、RankLand 榜单及明确牌线 Au/Ag/Cu 5/4/3；为 2023 第二十届广东省赛补齐原赛日期、RankLand 榜单及明确牌线 7/5/3。隔离两场 XCPC Rating 尚未更新的旧错位标题。
+- 为 2026 CCPC 福州邀请赛补入经 RankLand SRK 与 XCPC Rating 交叉核验的 QOJ 3784 镜像、13 题标签与 Rating；为 2026 上海市赛、2026 ICPC 沈阳邀请赛等补挂原赛 RankLand / XCPCIO Board 榜单。
+- 同步 XCPC Rating 2026-12-12 `BlendRating v2` 数值（刷新 1768 题已有 Rating，补齐 2021 ICPC 上海/沈阳及 2026 福州共 39 题 Rating）。
+- 维护自动化与 CI/CD：兼容 XCPC Rating 新列式 `problems-index.json` 与 XCPCIO 新数据域 `board-data.xcpcio.com`；新增多源自动同步脚本 `catalog:sync-ci`（以 RankLand/SRK 与 XCPCIO Board 为比赛榜单主源，结合 Universal Cup、XCPC Rating 与可选 Codeforces 官方 API 补齐逐题链接与元数据）、每日自动提 PR 工作流 `catalog-auto-sync.yml`，以及合并 `main` 后自动部署 GitHub Pages 并快进 `release` 的 CD 流程。
+
 ## 0.9.3
 
 - 新增 2026 ICPC 武汉站（13 题）和第七届辽宁省赛（14 题），附完整 QOJ 题单和原赛 RankLand 榜单。

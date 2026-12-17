@@ -5,7 +5,41 @@ import { atomicJson, readJson, sha256, normalizeTitle, names, problemIdentity, u
 
 export const RATING_URL = 'https://hei-maom.github.io/xcpcrating/data/problems-index.json';
 const mappingExclusions=JSON.parse(readFileSync(new URL('../fixtures/imports/xcpc-rating/problem-mapping-exclusions.json',import.meta.url),'utf8')).entries;
-export function inspectRating(catalog, rows) {
+
+export function normalizeRatingSnapshot(raw) {
+  if (Array.isArray(raw)) return raw;
+  if (
+    raw &&
+    typeof raw === 'object' &&
+    raw.contests &&
+    typeof raw.contests === 'object' &&
+    !Array.isArray(raw.contests) &&
+    raw.table &&
+    typeof raw.table === 'object' &&
+    Array.isArray(raw.table.fields) &&
+    Array.isArray(raw.table.rows) &&
+    raw.table.fields.every(field => typeof field === 'string')
+  ) {
+    const { fields, rows } = raw.table;
+    return rows.map(row => {
+      if (!Array.isArray(row) || row.length !== fields.length) throw new Error('Invalid XCPC Rating snapshot');
+      const entry = Object.fromEntries(fields.map((field, index) => [field, row[index]]));
+      const contestMeta = typeof entry.contestSlug === 'string' && Object.hasOwn(raw.contests, entry.contestSlug)
+        ? raw.contests[entry.contestSlug]
+        : null;
+      if (contestMeta && typeof contestMeta === 'object' && !Array.isArray(contestMeta)) {
+        for (const [key, value] of Object.entries(contestMeta)) {
+          if (entry[key] === undefined) entry[key] = value;
+        }
+      }
+      return entry;
+    });
+  }
+  throw new Error('Invalid XCPC Rating snapshot');
+}
+
+export function inspectRating(catalog, rawRows) {
+  const rows = normalizeRatingSnapshot(rawRows);
   if (!Array.isArray(rows) || rows.some(r => !r || typeof r.contestSlug !== 'string' || typeof r.alias !== 'string' || !Array.isArray(r.detailTags) || r.detailTags.some(t => typeof t !== 'string'))) throw new Error('Invalid XCPC Rating snapshot');
   const byIdentity = new Map();
   for (const p of catalog.problems) for (const s of p.sources) {

@@ -31,7 +31,7 @@ export function names(problem) {
 export async function download(url, path) {
   await mkdir(dirname(path), { recursive: true });
   const temporary = `${path}.download-${process.pid}`;
-  await promisify(execFile)('curl', ['-fL', '--retry', '2', '--max-time', '60', '-sS', url, '-o', temporary]);
+  await promisify(execFile)('curl', ['-fL', '--retry', '2', '--max-time', '60', '-sS', '-A', 'xcpc-tracker/1.0', url, '-o', temporary]);
   await rename(temporary, path);
 }
 export async function parallel(items, action, limit = 6) {

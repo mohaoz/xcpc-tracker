@@ -5,6 +5,7 @@ import { join } from "node:path";
 import { describe, expect, it, vi } from "vitest";
 
 import { sha256 } from "../../../scripts/source-import-lib.mjs";
+import { latestRatingValue, latestTagsValue } from "../../../scripts/catalog-rating-review.mjs";
 import { readRepoJson, repoPath, repoRoot } from "./helpers/repo";
 
 const generated = vi.hoisted(() => ({ bundle: null as unknown, cached: null as any }));
@@ -134,9 +135,9 @@ describe("CF metadata refresh (2026-10-02 user export)", () => {
       for (const row of rating.values) {
         const p = problems.get(row.problem_id);
         expect(p.title).toBe(row.title);
-        expect(p.rating).toBe(row.value);
+        expect(p.rating).toBe(latestRatingValue(row.problem_id, row.value));
         expect(p.sources.some((s: any) => s.provider === "xcpc_rating" && s.provider_problem_id === row.source_identity)).toBe(true);
-        expect(p.tags).toEqual([]);
+        expect(p.tags).toEqual(latestTagsValue(row.problem_id, []));
       }
       expect(new Set(gz.correspondence.map((r: any) => r.ordinal)).size).toBe(13);
       for (const row of gz.correspondence) {

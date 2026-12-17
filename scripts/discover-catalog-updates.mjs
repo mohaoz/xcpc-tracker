@@ -4,11 +4,11 @@ import {tmpdir} from 'node:os';
 import {pathToFileURL,fileURLToPath} from 'node:url';
 import {parseIndex} from './rankland-lib.mjs';
 import {sha256, atomicJson, normalizeTitle, problemIdentity} from './source-import-lib.mjs';
-import {RATING_URL} from './import-xcpc-rating.mjs';
+import {RATING_URL, normalizeRatingSnapshot} from './import-xcpc-rating.mjs';
 
 export const SOURCE_URLS = {
   rating: RATING_URL,
-  board: 'https://board.xcpcio.com/data/index/contest_list.json',
+  board: 'https://board-data.xcpcio.com/data/index/contest_list.json',
   rankland: 'https://api.github.com/repos/algoux/srk-collection/commits/HEAD',
 };
 const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -40,10 +40,11 @@ function uniqueEntries(entries) {
 
 export function normalizeSource(provider, raw) {
   if (provider === 'rating') {
-    if (!Array.isArray(raw)) throw new Error('Invalid Rating snapshot');
+    let rows;
+    try { rows = normalizeRatingSnapshot(raw); } catch { throw new Error('Invalid Rating snapshot'); }
     const groups = new Map();
     const keys = new Set();
-    for (const row of raw) {
+    for (const row of rows) {
       nonempty(row?.contestSlug,'contestSlug'); nonempty(row.alias,'alias');
       for(const field of ['title','contestTitle','problemUrl'])if(row[field]!=null && typeof row[field]!=='string')throw new Error(`Invalid Rating ${field}`);
       if (!Array.isArray(row.detailTags) || row.detailTags.some(tag=>typeof tag!=='string')) throw new Error('Invalid Rating tags');
@@ -56,7 +57,7 @@ export function normalizeSource(provider, raw) {
       groups.set(row.contestSlug,group);
     }
     return uniqueEntries([...groups].map(([slug,problems])=>({
-      id:slug,title:raw.find(row=>row.contestSlug===slug).contestTitle || slug,
+      id:slug,title:rows.find(row=>row.contestSlug===slug).contestTitle || slug,
       url:'https://hei-maom.github.io/xcpcrating/#/problems',
       problems:problems.sort((a,b)=>compare(a.alias,b.alias)),
     })));

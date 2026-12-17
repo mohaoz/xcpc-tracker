@@ -1,13 +1,17 @@
-# 手动发现比赛与来源更新
+# 发现比赛与多源自动同步
 
-工具只生成待审核列表，不修改正式目录、成员状态或发布分支。暂不接入每日 Actions 或 CI，也不生成 QOJ 导出队列。
+`npm run catalog:discover` 只生成待审核列表，不修改正式目录、成员状态或发布分支，也不请求受验证保护的 `qoj.ac` 页面。
+
+若要执行多源自动同步并生成可合并的 PR，请使用 `npm run catalog:sync-ci`（默认 `--dry-run`，仅输出 `tmp/sync-ci/report.md` 与 `receipt.json`；在 GitHub Actions `.github/workflows/catalog-auto-sync.yml` 中每日运行 `--apply` 并在完整 `deploy:build` 通过后自动提交 PR 到 `main`）。
 
 ## 使用
 
 ```sh
 npm run catalog:discover
 npm run catalog:discover -- --offline
-npx vitest run tests/tools/catalog-discovery.test.ts
+npm run catalog:sync-ci
+npm run catalog:sync-ci -- --apply --refresh-ratings --bump-version
+npx vitest run tests/tools/catalog-discovery.test.ts tests/tools/catalog-sync-ci.test.ts
 ```
 
 首次运行建立观察基线；后续运行比较变化。`first_seen` 只表示首次观察，不保证是新举办的比赛。来源消失只报告 `missing_upstream`，不删除目录。不同来源的同名比赛仅作为候选，不自动合并或推断组别。

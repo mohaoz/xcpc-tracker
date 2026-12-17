@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { describe, expect, it } from "vitest";
 import { problemIdentity, readJson, sha256 } from "../../scripts/source-import-lib.mjs";
+import { latestRatingValue, latestTagsValue } from "../../scripts/catalog-rating-review.mjs";
 
 const catalog = await readJson("catalog/default-catalog.min.json");
 const rawPath = "fixtures/imports/qoj/2026-11-02-changchun-xian-browser-export.json";
@@ -68,10 +69,10 @@ describe("Changchun/Xi'an 2026 catalog additions", () => {
       expect(problem.sources.some((s: any) => s.provider === "qoj" && s.url === row.problemUrl)).toBe(true);
       expect(Date.parse(row.startAt)).toBe(Date.parse(contest.startAt));
       expect(Number.isFinite(problem.rating) && problem.rating >= 0).toBe(true);
-      expect(problem.rating).toBe(row.problemRating);
+      expect(problem.rating).toBe(latestRatingValue(problem.problemId, row.problemRating));
       expect(row.status).toBe("unknown");
       expect(row.detailTags).toStrictEqual([]);
-      expect(problem.tags).toStrictEqual([]);
+      expect(problem.tags).toStrictEqual(latestTagsValue(problem.problemId, []));
       expect(problem.sources.some((s: any) => s.provider === "xcpc_rating" &&
         s.provider_problem_id === `${match.contest_slug}:${match.ordinal}` && s.source_title === row.title,
       )).toBe(true);

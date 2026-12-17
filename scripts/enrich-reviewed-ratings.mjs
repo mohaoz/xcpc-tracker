@@ -1,13 +1,13 @@
 import { readFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import { atomicJson, readJson, sha256, names, normalizeTitle } from './source-import-lib.mjs';
-import { inspectRating } from './import-xcpc-rating.mjs';
+import { inspectRating, normalizeRatingSnapshot } from './import-xcpc-rating.mjs';
 
 // Enrich only previously reviewed source identities; never guess by ordinal alone.
 export function enrichReviewedRatings(catalog, raw, review) {
   if (review.review?.status !== 'approved' || !review.review?.reviewed_by) throw new Error('Rating review is not approved');
   if (sha256(raw) !== review.source_sha256) throw new Error('Snapshot differs from reviewed source');
-  const rows = JSON.parse(raw);
+  const rows = normalizeRatingSnapshot(JSON.parse(raw));
   const values = new Map();
   for (const row of rows) {
     const key = `${row.contestSlug}:${row.alias}`;
